@@ -6,21 +6,25 @@ RuralCare follows a client-server architecture. The patient and doctor use a mob
 
 ## 2. System Architecture Diagram
 
-```mermaid
-flowchart TD
-    A[Patient / Health Worker / Doctor]
-    B[RuralCare PWA Frontend]
-    C[Service Worker]
-    D[IndexedDB - Offline Requests]
-    E[ASP.NET Core Web API]
-    F[SQLite Database]
-
-    A --> B
-    B <--> C
-    B <--> D
-    B -->|REST API| E
-    E <--> F
-```
+Patient / Health Worker / Doctor
+              |
+              v
+      RuralCare PWA Frontend
+              |
+       +------+------+
+       |             |
+       v             v
+  Service Worker  IndexedDB
+       |             |
+       +------+------+
+              |
+           REST API
+              |
+              v
+     ASP.NET Core Web API
+              |
+              v
+        SQLite Database
 
 ## 3. Main Components
 
