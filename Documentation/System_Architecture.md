@@ -18,7 +18,7 @@ flowchart TD
     A --> B
     B <--> C
     B <--> D
-    B <-->|REST API| E
+    B -->|REST API| E
     E <--> F
 ```
 
